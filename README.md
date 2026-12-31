@@ -15,6 +15,17 @@ Developed as an honors final project for CMPSC 121 at Penn State Behrend and sub
 - CSV flight data exports
 - Input validation and error handling
 
+## Application Showcase
+
+### Rocket Configuration
+![Rocket Configuration](configuration.png.png)
+
+### Flight Simulation
+![Flight Simulation](launch.png.png)
+
+### Flight Results
+![Flight Results](results.png.png)
+
 ## Project Architecture
 
 | Component | Responsibility |
