@@ -37,8 +37,9 @@ Developed as an honors final project for CMPSC 121 at Penn State Behrend and sub
 
 ## Technologies
 
-- C++
+- C++20
 - CMake
+- raylib 5.5
 - Object-oriented programming
 - Numerical physics simulation
 - CSV data processing
