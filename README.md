@@ -54,6 +54,41 @@ flight performance under simplified atmospheric conditions.
 This application is intended for educational and demonstration
 purposes, not real-world aerospace engineering.
 
+## Build and Run
+
+### Requirements
+
+- C++20-compatible compiler
+- CMake 4.3 or newer
+- Internet connection for initial dependency download
+
+### Dependencies
+
+The application uses raylib 5.5 for graphical rendering.
+CMake FetchContent automatically downloads the dependency.
+
+### Build Instructions
+
+Clone the repository:
+
+```bash
+git clone https://github.com/JoeySaad/Rocket-Launch-Simulator.git
+cd Rocket-Launch-Simulator
+```
+
+Configure and build:
+
+```bash
+cmake -S . -B build
+cmake --build build --config Release
+```
+
+Run the generated Final_Project executable from the build
+directory or its Release subdirectory.
+
+Alternatively, open the project in CLion using CMakeLists.txt.
+```
+
 ## Developer
 
 Joey Saad
